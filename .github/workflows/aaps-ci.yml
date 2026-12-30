@@ -112,12 +112,12 @@ jobs:
             emit_masked GDRIVE_CLIENT_ID
             emit_masked GDRIVE_CLIENT_SE
             emit_masked GDRIVE_REFRESH_T
-            echo "✅ Google Drive OAuth2'
+            echo "✅ Google Drive OAuth2”
           fi
 
         - name: Check Secrets
         run: |
-          echo "🔍 Checking required secrets..."
+         echo "🔍 Checking required secrets..."
           MISSING=0
 
           check_secret() {
