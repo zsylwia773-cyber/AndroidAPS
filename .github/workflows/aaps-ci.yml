@@ -379,7 +379,8 @@ jobs:
             uses: actions/upload-artifact@v4
             with:
              name: AndroidAPS-APK
-             path: "aaps-*.apk"
+             path: "**/*.apk"
+
 
   # Configuration: Threshold-based cleanup
   # Clean up only occurs when total runs exceed: keep_runs + keep_threshold (e.g., 20 + 5 = 25)
