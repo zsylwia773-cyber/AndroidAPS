@@ -100,13 +100,7 @@ jobs:
 
             echo "✅ Keystore parameters extracted from KEYSTORE_SET"
           else
-            echo "ℹ️ KEYSTORE_SET not provided, using separate secrets."
-            emit KEYSTORE_BASE64   "$S_KEYSTORE_BASE64"
-            emit KEYSTORE_PASSWORD "$S_KEYSTORE_PASSWORD"
-            emit KEY_ALIAS         "$S_KEY_ALIAS"
-            emit KEY_PASSWORD      "$S_KEY_PASSWORD"
-          fi
-          emit GDRIVE_OAUTH2 "$S_GDRIVE_OAUTH2"
+            
 
       - name: Check Secrets
         run: |
